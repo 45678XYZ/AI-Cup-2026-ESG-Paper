@@ -16,7 +16,7 @@ Logos: NCU (left) and NTCIR (right, white letters with the green leaf).
 
 - ESG promise verification labels each paragraph with **four linked fields**, and the output is meant for audit-oriented use. (Section 1)
 - A record is only usable if its fields agree, yet independent classifiers can combine plausible labels into an impossible tuple. (Section 1)
-- The official metric scores each field on its own, so an invalid tuple still earns **44.3%** of the weighted field credit. (Section 1, Table 8)
+- The official metric scores each field on its own, so an invalid tuple still earns **44.3%** of the weighted field credit on average. (Section 1, Table 8)
 - **Question.** Can a retraining-free decision rule guarantee legal outputs, and how does it change field-wise versus whole-tuple scores? (Section 1)
 
 ## 2 · Task & Data
@@ -62,7 +62,7 @@ Table 7 of the paper.
 
 - When the parent is wrong, projection overwrites a correct child with N/A; when the parent is right, it repairs an unsupported child. (Section 7.1)
 - Credit for correct N/A predictions goes up and credit for correct substantive predictions goes down in all five corpora, yet whole tuples improve in every one. (Table 7)
-- Joint decoding revises PS on **339 of 12,000** rows: 225 become correct and 114 wrong, but whole-row correctness on them falls **114 → 47**. (Section 7.1)
+- Pooled over both protocols (document-disjoint, same-document) and three seeds, joint decoding revises PS on **339 of 12,000** rows: 225 become correct and 114 wrong, but whole-row correctness on them falls **114 → 47**. (Section 7.1)
 - Fixing a parent rarely saves a row whose children stay wrong; breaking a correct parent always loses it. (Section 7.1)
 
 ## 7 · Implications for Audit Use
