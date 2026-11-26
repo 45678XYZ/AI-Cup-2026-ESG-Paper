@@ -6,7 +6,7 @@
 
 **Hierarchical Projection as a Validity Layer for Multilingual ESG Promise Verification**
 
-Sheng-Xun Chen, Chun-Wei Chen, Hsin-Chen Han, Shi-Yu Huang
+Sheng-Xun Chen, Chun-Wei Chen, Hsin-Cheng Han, Shi-Yu Huang
 
 National Central University, Taiwan · Team_10537 · NTCIR-19 AI CUP Special Session · VeriPromiseESG Task
 
