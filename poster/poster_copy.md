@@ -40,9 +40,10 @@ Figure 1 of the paper, with the right-hand column below.
 **Evaluation**
 
 - `hfl/chinese-roberta-wwm-ext-large` with four independent heads. (Section 4.1)
-- Five-way cross-fitting, three seeds, document-disjoint split. (Section 5.1)
+- Five-way cross-fitting, three seeds; document-disjoint and same-document splits. (Section 5.1)
+- Official **wF1** weights each field's macro-F1 by 0.20/0.15/0.30/0.35 (PS/VT/ES/EQ); **tuple accuracy** counts a row only if all four fields are right. (Eq. 6, Section 5.2)
 - Paired report-cluster bootstrap, Holm-adjusted. (Section 5.2)
-- External: 4 backbones × λ ∈ {0, 0.3} in each of 4 languages = **32 arms**. (Section 5.1)
+- External: 4 backbones × 4 languages, each trained with and without a structural loss that penalizes invalid tuples = **32 arms**. (Sections 4.1 and 5.1)
 
 ## 4 · Results: Chinese Anchor
 

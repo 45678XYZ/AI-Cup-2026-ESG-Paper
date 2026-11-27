@@ -145,10 +145,15 @@
     \begin{itemize}
       \item \texttt{\fontsize{24}{30}\selectfont hfl/chinese-roberta-wwm-ext-large},
         four independent heads.
-      \item Five-way cross-fitting, three seeds, document-disjoint split.
+      \item Five-way cross-fitting, three seeds; document-disjoint and
+        same-document splits.
+      \item Official \textbf{wF1} weights each field's macro-F1 by
+        0.20/0.15/0.30/0.35 (PS/VT/ES/EQ); \textbf{tuple accuracy} counts a
+        row only if all four fields are right.
       \item Paired report-cluster bootstrap, Holm-adjusted.
-      \item External: 4 backbones $\times$ $\lambda\in\{0,0.3\}$ in each of 4
-        languages = \textbf{32 arms}.
+      \item External: 4 backbones $\times$ 4 languages, each trained with
+        and without a structural loss that penalizes invalid tuples
+        = \textbf{32 arms}.
     \end{itemize}
   \end{minipage}
 \end{block}
