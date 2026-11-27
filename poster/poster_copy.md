@@ -23,7 +23,7 @@ Logos: NCU (left) and NTCIR (right, white letters with the green leaf).
 
 **Labels**
 
-- Fields [3]: promise status (PS: Yes, No), verification timeline (VT: already, <2, 2–5, >5 years), evidence status (ES: Yes, No), evidence quality (EQ: Clear, Not Clear, Misleading). (Section 3)
+- Fields [3]: promise status (**PS**: Yes, No), verification timeline (**VT**: already, <2, 2–5, >5 years), evidence status (**ES**: Yes, No), evidence quality (**EQ**: Clear, Not Clear, Misleading). (Section 3)
 - Hard rules: PS = No ⇒ VT = ES = EQ = N/A; PS = Yes ⇒ VT, ES ≠ N/A; ES = No ⇒ EQ = N/A; ES = Yes ⇒ EQ ≠ N/A. (Section 3)
 
 **Datasets**
@@ -47,7 +47,7 @@ Figure 1 of the paper, with the right-hand column below.
 - Protocols: document-disjoint, same-document; five-way cross-fitting, three seeds. (Section 5.1)
 - Metrics: official **wF1** weights each field's macro-F1 by 0.20/0.15/0.30/0.35 (PS/VT/ES/EQ); **tuple accuracy** counts a row only if all four fields are right. (Eq. 6, Section 5.2)
 - Significance: paired report-cluster bootstrap, Holm-adjusted. (Section 5.2)
-- External: 4 backbones × 4 languages, each trained with and without a structural loss that penalizes invalid tuples = **32 arms**. (Sections 4.1 and 5.1)
+- External: 4 backbones × 4 languages, each trained with and without a structural loss that penalizes invalid tuples = 32 arms. (Sections 4.1 and 5.1)
 
 ## 4 · Results: Chinese Anchor
 
