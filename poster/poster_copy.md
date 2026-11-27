@@ -22,7 +22,7 @@ Logos: NCU (left) and NTCIR (right, white letters with the green leaf).
 ## 2 · Task & Data
 
 - Fields: promise status (PS), verification timeline (VT), evidence status (ES), evidence quality (EQ). (Section 3)
-- Hard rules: PS = No ⇒ VT = ES = EQ = N/A; ES = No ⇒ EQ = N/A. (Section 3)
+- Hard rules: PS = No ⇒ VT = ES = EQ = N/A; PS = Yes ⇒ VT, ES ≠ N/A; ES = No ⇒ EQ = N/A; ES = Yes ⇒ EQ ≠ N/A. (Section 3)
 - Only **17 of 120** label combinations are legal. (Eq. 1)
 - AI CUP 2026: 2,000 Chinese paragraphs from 49 reports, all legal (15 of 17 states observed). (Section 3)
 - ML-Promise: English, French, and Japanese (400 paragraphs each), Korean (500 PDF pages). (Section 3)

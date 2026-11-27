@@ -109,8 +109,10 @@
   \begin{itemize}
     \item Fields: promise status (PS), verification timeline (VT), evidence
       status (ES), evidence quality (EQ).
-    \item Hard rules: PS\,=\,No $\Rightarrow$ VT\,=\,ES\,=\,EQ\,=\,N/A;\\
-      ES\,=\,No $\Rightarrow$ EQ\,=\,N/A.
+    \item Hard rules: PS\,=\,No $\Rightarrow$ VT\,=\,ES\,=\,EQ\,=\,N/A;\enspace
+      PS\,=\,Yes $\Rightarrow$ VT,\,ES\,$\neq$\,N/A;\\
+      ES\,=\,No $\Rightarrow$ EQ\,=\,N/A;\enspace ES\,=\,Yes $\Rightarrow$
+      EQ\,$\neq$\,N/A.
     \item Only \valid{17 of 120} label combinations are legal.
     \item \textbf{AI CUP 2026}: 2,000 Chinese paragraphs from 49 reports, all
       legal (15 of 17 states observed).
