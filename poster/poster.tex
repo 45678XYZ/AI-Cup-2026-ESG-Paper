@@ -134,12 +134,14 @@
   \begin{minipage}[t]{0.465\linewidth}\vspace{0pt}
     \sub{Validity-preserving output rules}
     \begin{itemize}
-      \item \textbf{\textcolor{navy}{Projection}}: greedy and top-down. Pick PS; under PS\,=\,Yes take
-        the best substantive VT and ES; under ES\,=\,Yes the best substantive
-        EQ. \valid{Always legal}, no retraining.
+      \item \textbf{\textcolor{navy}{Projection}}: greedy and top-down. Pick PS, then the best
+        substantive VT and ES if PS\,=\,Yes, then the best substantive EQ if
+        ES\,=\,Yes.
       \item \textbf{\textcolor{navy}{17-state decoding}}: return the legal state with the highest
         summed log-score.
-      \item Calibration: none, global, or conditional class biases.
+      \item Calibration: none, global, or conditional per-class biases
+        tuned on a held-out fold. Conditional biases use only rows whose gold
+        parent is Yes.
     \end{itemize}
     \sub{Evaluation}
     \begin{itemize}

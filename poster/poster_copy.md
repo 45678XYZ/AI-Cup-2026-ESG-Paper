@@ -33,9 +33,9 @@ Figure 1 of the paper, with the right-hand column below.
 
 **Validity-preserving output rules**
 
-- **Projection**: greedy and top-down. Pick PS; under PS = Yes take the best substantive VT and ES; under ES = Yes the best substantive EQ. Always legal, with no retraining. (Section 4.3)
+- **Projection**: greedy and top-down. Pick PS, then the best substantive VT and ES if PS = Yes, then the best substantive EQ if ES = Yes. (Section 4.3)
 - **17-state decoding**: return the legal state with the highest summed log-score. (Eq. 5)
-- Calibration: none, global, or conditional class biases. (Section 4.2)
+- Calibration: none, global, or conditional per-class biases tuned on a held-out fold. Conditional biases use only rows whose gold parent is Yes. (Section 4.2)
 
 **Evaluation**
 
