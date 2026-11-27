@@ -41,6 +41,7 @@ Green text is always bold and large: #00A040 on white is about 3.4:1, enough for
 - Fira Sans throughout, set ragged-right with hyphenation off.
 - Title 76 pt bold, authors 40 pt, affiliation 31 pt, block titles 38 pt bold.
 - Body 26 pt (the usual minimum is 24 pt), tables 23 pt, notes and references 20 pt.
+- Three levels inside a block: sub-headings bold navy after a short green rule; bullet lead-in labels (Fields, Projection, Backbone, …) Fira Sans SemiBold in body ink, via `\lbl`; body text regular. Key terms inside a bullet (PS, wF1, tuple accuracy, …) stay bold.
 
 ## Figures, tables, and logos
 

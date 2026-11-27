@@ -37,6 +37,9 @@
 \newcommand{\notesize}{\fontsize{20}{26}\selectfont}
 \newcommand{\hl}[1]{\textbf{\textcolor{accent}{#1}}}
 \newcommand{\valid}[1]{\textbf{\textcolor{leaf}{#1}}}
+% Bullet lead-in labels: SemiBold in body ink, one step below the bold navy
+% sub-headings, so the two levels stay apart.
+\newcommand{\lbl}[1]{{\firasemibold #1}}
 \newcommand{\fittable}[1]{{\tablesize\rowcolors{2}{rowtint}{white}\adjustbox{max width=\linewidth}{\input{#1}}}}
 \newcommand{\srcnote}[1]{\par\vspace{4mm}{\centering\notesize\textcolor{muted}{#1}\par}}
 \newcommand{\sub}[1]{\par\vspace{3mm}{\color{leaf}\rule[0.3em]{0.9em}{0.2em}}\hspace{0.4em}{\bfseries\textcolor{navy}{#1}}\par\vspace{1mm}}
@@ -109,20 +112,20 @@
 \begin{block}{\sectitle{2}{Task \& Data}}
   \sub{Labels}
   \begin{itemize}
-    \item Fields [3]: promise status (PS: Yes, No), verification
+    \item \lbl{Fields} [3]: promise status (PS: Yes, No), verification
       timeline (VT: already, <2, 2--5, >5 years), evidence status
       (ES: Yes, No), evidence quality (EQ: Clear, Not Clear,
       Misleading).
-    \item Hard rules: PS\,=\,No $\Rightarrow$ VT\,=\,ES\,=\,EQ\,=\,N/A;\enspace
+    \item \lbl{Hard rules}: PS\,=\,No $\Rightarrow$ VT\,=\,ES\,=\,EQ\,=\,N/A;\enspace
       PS\,=\,Yes $\Rightarrow$ VT,\,ES\,$\neq$\,N/A;\\
       ES\,=\,No $\Rightarrow$ EQ\,=\,N/A;\enspace ES\,=\,Yes $\Rightarrow$
       EQ\,$\neq$\,N/A.
   \end{itemize}
   \sub{Datasets}
   \begin{itemize}
-    \item \textbf{AI CUP 2026} [1,\,2]: 2,000 labeled Chinese development
+    \item \lbl{AI CUP 2026} [1,\,2]: 2,000 labeled Chinese development
       paragraphs from 49 reports, all gold tuples legal.
-    \item \textbf{ML-Promise} [4]: English, French, Japanese (400 paragraphs each),
+    \item \lbl{ML-Promise} [4]: English, French, Japanese (400 paragraphs each),
       Korean (500 pages).
   \end{itemize}
 \end{block}
@@ -139,26 +142,26 @@
   \begin{minipage}[t]{0.465\linewidth}\vspace{0pt}
     \sub{Validity-preserving output rules}
     \begin{itemize}
-      \item \textbf{\textcolor{navy}{Projection}}: greedy and top-down. Pick PS, then the best
+      \item \lbl{Projection}: greedy and top-down. Pick PS, then the best
         substantive VT and ES if PS\,=\,Yes, then the best substantive EQ if
         ES\,=\,Yes.
-      \item \textbf{\textcolor{navy}{17-state decoding}}: return the legal state with the highest
+      \item \lbl{17-state decoding}: return the legal state with the highest
         summed log-score.
-      \item Calibration: none, global, or conditional per-class biases
+      \item \lbl{Calibration}: none, global, or conditional per-class biases
         tuned on a held-out fold. Conditional biases use only rows whose gold
         parent is Yes.
     \end{itemize}
     \sub{Evaluation}
     \begin{itemize}
-      \item Backbone: \texttt{\fontsize{24}{30}\selectfont hfl/chinese-roberta-wwm-ext-large},
+      \item \lbl{Backbone}: \texttt{\fontsize{24}{30}\selectfont hfl/chinese-roberta-wwm-ext-large},
         four independent heads.
-      \item Protocols: document-disjoint, same-document; five-way
+      \item \lbl{Protocols}: document-disjoint, same-document; five-way
         cross-fitting, three seeds.
-      \item Metrics: official \textbf{wF1} weights each field's macro-F1 by
+      \item \lbl{Metrics}: official \textbf{wF1} weights each field's macro-F1 by
         0.20/0.15/0.30/0.35 (PS/VT/ES/EQ); \textbf{tuple accuracy} counts a
         row only if all four fields are right.
-      \item Significance: paired report-cluster bootstrap, Holm-adjusted.
-      \item External: 4 backbones $\times$ 4 languages, each trained with
+      \item \lbl{Significance}: paired report-cluster bootstrap, Holm-adjusted.
+      \item \lbl{External}: 4 backbones $\times$ 4 languages, each trained with
         and without a structural loss that penalizes invalid tuples
         = \textbf{32 arms}.
     \end{itemize}

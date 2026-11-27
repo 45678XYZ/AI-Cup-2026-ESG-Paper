@@ -1,6 +1,6 @@
 # Poster copy
 
-`poster.tex` sets this copy. Section names follow the usual research-poster order: Introduction, Task & Data, Methodology, Results, Discussion, Conclusion, References. Each number is followed by its source in the camera-ready paper.
+`poster.tex` sets this copy. Bullet lead-in labels are set in SemiBold on the poster (see `poster_layout.md`). Section names follow the usual research-poster order: Introduction, Task & Data, Methodology, Results, Discussion, Conclusion, References. Each number is followed by its source in the camera-ready paper.
 
 ## Title block
 
@@ -37,8 +37,8 @@ Figure 1 of the paper, with the right-hand column below.
 
 **Validity-preserving output rules**
 
-- **Projection**: greedy and top-down. Pick PS, then the best substantive VT and ES if PS = Yes, then the best substantive EQ if ES = Yes. (Section 4.3)
-- **17-state decoding**: return the legal state with the highest summed log-score. (Eq. 5)
+- Projection: greedy and top-down. Pick PS, then the best substantive VT and ES if PS = Yes, then the best substantive EQ if ES = Yes. (Section 4.3)
+- 17-state decoding: return the legal state with the highest summed log-score. (Eq. 5)
 - Calibration: none, global, or conditional per-class biases tuned on a held-out fold. Conditional biases use only rows whose gold parent is Yes. (Section 4.2)
 
 **Evaluation**
