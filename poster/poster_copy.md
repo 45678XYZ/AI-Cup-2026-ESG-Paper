@@ -15,7 +15,7 @@ Logos: NCU (left) and NTCIR (right, white letters with the green leaf).
 ## 1 · Introduction
 
 - ESG promise verification labels each paragraph with **four linked fields**, and the output is meant for audit-oriented use. (Section 1)
-- A record is only usable if its fields agree, yet independent classifiers can combine plausible labels into an impossible tuple. (Section 1)
+- A record is only usable if its fields agree, yet independent per-field argmax combines plausible labels into an invalid tuple on **12.55%** of rows. (Section 1, Table 2)
 - The official metric scores each field on its own, so an invalid tuple still earns **44.3%** of the weighted field credit on average. (Section 1, Table 8)
 - **Question.** Can a retraining-free decision rule guarantee legal outputs, and how does it change field-wise versus whole-tuple scores? (Section 1)
 

@@ -96,7 +96,8 @@
     \item ESG promise verification labels each paragraph with \textbf{four linked
       fields}, and the output is meant for audit-oriented use.
     \item A record is only usable if its fields agree, yet independent
-      classifiers can combine plausible labels into an impossible tuple.
+      per-field argmax combines plausible labels into an invalid tuple on
+      \valid{12.55\%} of rows.
     \item The official metric scores each field on its own, so an invalid
       tuple still earns \textbf{44.3\%} of the weighted field credit on
       average.
