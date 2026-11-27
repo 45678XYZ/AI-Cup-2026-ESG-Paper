@@ -12,7 +12,7 @@
 | Row | Left | Right |
 |---|---|---|
 | Header band (full width) | NCU logo · title, authors, affiliation, team, venue · NTCIR logo | — |
-| A | **1 · Introduction**, ending in the research question below a thin rule | **2 · Task & Data** |
+| A | **1 · Introduction**, ending in the research question below a thin rule | **2 · Task & Data**: two lists, labels and datasets |
 | B (full width) | **3 · Methodology**: Figure 1 (50%) and two lists, output rules and evaluation (46%) | — |
 | C (full width) | **4 · Results: Chinese Anchor**: Table 2 (57.5%) and Table 4 (39.5%), then two bullets | — |
 | D | **5 · Multilingual Replication**: Table 7 and two bullets | **6 · Why the Metrics Disagree** |
@@ -27,7 +27,7 @@ Navy carries the structure. The two highlight colors carry meaning: **green mark
 |---|---|---|
 | navy | 12, 45, 87 | Header and footer bands, block title bars, bullets, sub-headings |
 | accent | 26, 99, 176 | Performance results only: +0.035, −0.006, 32/32, 14/32 |
-| leaf | 0, 160, 64 | Validity results (12.55% in the Introduction, 12.55% → 0) in bold; section-number badges; short rules under the title, before the two Methodology sub-headings, and before the research question and takeaway; header separators |
+| leaf | 0, 160, 64 | Validity results (12.55% in the Introduction, 12.55% → 0) in bold; section-number badges; short rules under the title, before the sub-headings in Task & Data and Methodology, and before the research question and takeaway; header separators |
 | numeral | 150, 184, 224 | Reference numbers on the footer band |
 | pagebg | 241, 245, 249 | Page ground behind the white blocks |
 | rowtint | 236, 242, 249 | Alternate table rows |
