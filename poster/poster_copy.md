@@ -23,7 +23,7 @@ Logos: NCU (left) and NTCIR (right, white letters with the green leaf).
 
 **Labels**
 
-- Fields [3]: promise status (PS), verification timeline (VT), evidence status (ES), evidence quality (EQ). (Section 3)
+- Fields [3]: promise status (PS: Yes, No), verification timeline (VT: already, <2, 2–5, >5 years), evidence status (ES: Yes, No), evidence quality (EQ: Clear, Not Clear, Misleading). (Section 3)
 - Hard rules: PS = No ⇒ VT = ES = EQ = N/A; PS = Yes ⇒ VT, ES ≠ N/A; ES = No ⇒ EQ = N/A; ES = Yes ⇒ EQ ≠ N/A. (Section 3)
 
 **Datasets**
