@@ -145,14 +145,14 @@
     \end{itemize}
     \sub{Evaluation}
     \begin{itemize}
-      \item \texttt{\fontsize{24}{30}\selectfont hfl/chinese-roberta-wwm-ext-large},
+      \item Backbone: \texttt{\fontsize{24}{30}\selectfont hfl/chinese-roberta-wwm-ext-large},
         four independent heads.
-      \item Five-way cross-fitting, three seeds; document-disjoint and
-        same-document splits.
-      \item Official \textbf{wF1} weights each field's macro-F1 by
+      \item Protocols: document-disjoint, same-document; five-way
+        cross-fitting, three seeds.
+      \item Metrics: official \textbf{wF1} weights each field's macro-F1 by
         0.20/0.15/0.30/0.35 (PS/VT/ES/EQ); \textbf{tuple accuracy} counts a
         row only if all four fields are right.
-      \item Paired report-cluster bootstrap, Holm-adjusted.
+      \item Significance: paired report-cluster bootstrap, Holm-adjusted.
       \item External: 4 backbones $\times$ 4 languages, each trained with
         and without a structural loss that penalizes invalid tuples
         = \textbf{32 arms}.
