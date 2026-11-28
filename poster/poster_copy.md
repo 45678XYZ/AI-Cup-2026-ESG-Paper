@@ -53,7 +53,7 @@ Figure 1 of the paper, with the right-hand column below.
 
 Tables 2 and 3 of the paper, side by side.
 
-- Projection removes every invalid tuple (**12.55% → 0**) and raises tuple accuracy by **+0.035** (p_Holm = .001), while official wF1 does not move (Δ = −0.001, p_Holm = 1.000). (Tables 2, 3)
+- Projection removes every invalid tuple (**12.55% → 0**) and raises tuple accuracy by **+0.035** (p_Holm = .001), while its official wF1 contrast is undetected (Δ = −0.001, p_Holm = 1.000). (Tables 2, 3)
 - Searching all 17 states does not help: joint decoding loses **−0.006** tuple accuracy to projection (p_Holm = .028). (Table 3)
 
 ## 5 · Multilingual Replication
