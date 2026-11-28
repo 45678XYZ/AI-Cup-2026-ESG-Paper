@@ -65,10 +65,10 @@ Table 7 of the paper.
 
 ## 6 · Why the Metrics Disagree
 
-- When the parent is wrong, projection overwrites a correct child with N/A; when the parent is right, it repairs an unsupported child. (Section 7.1)
-- Credit for correct N/A predictions goes up and credit for correct substantive predictions goes down in all five corpora, yet whole tuples improve in every one. (Table 7)
+- A wrong parent can make projection overwrite a correct substantive child with N/A; a right parent lets it repair an unsupported child. (Section 7.1)
+- In each of the five preselected arms, correct N/A predictions increase, correct substantive predictions decrease, and tuple accuracy rises. (Table 7)
 - Pooled over both protocols (document-disjoint, same-document) and three seeds, joint decoding revises PS on **339 of 12,000** rows: 225 become correct and 114 wrong, but whole-row correctness on them falls **114 → 47**. (Section 7.1)
-- Fixing a parent rarely saves a row whose children stay wrong; breaking a correct parent always loses it. (Section 7.1)
+- Only 47 of the 225 PS corrections yielded a fully correct row; breaking a correct parent always loses it. (Section 7.1)
 
 ## 7 · Implications for Audit Use
 
@@ -78,7 +78,7 @@ Table 7 of the paper.
   - records: tuple accuracy among valid outputs
   - single-field actions: that field's F1, or recall for a rare class
   - portfolio statistics: class-level scores, keeping validity
-  - leaderboards: official wF1, but not for gaps under 0.008
+  - leaderboards: official wF1, with uncertainty reported for score differences
 
 ## 8 · Conclusion
 

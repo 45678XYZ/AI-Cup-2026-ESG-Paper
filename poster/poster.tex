@@ -205,15 +205,16 @@
 \end{block}
 \begin{block}{\sectitle{6}{Why the Metrics Disagree}}
   \begin{itemize}
-    \item A wrong parent makes projection overwrite a correct child with N/A;
-      a right parent lets it repair an unsupported child.
-    \item N/A credit goes up and substantive credit goes down in all five
-      corpora, yet whole tuples improve in every one.
+    \item A wrong parent can make projection overwrite a correct substantive
+      child with N/A; a right parent lets it repair an unsupported child.
+    \item In each of the five preselected arms, correct N/A predictions
+      increase, correct substantive predictions decrease, and tuple accuracy
+      rises.
     \item Pooled over both protocols (document-disjoint, same-document) and
       three seeds, joint decoding revises PS on \textbf{339 of 12,000} rows:
       225 become correct and 114 wrong, but whole-row correctness on them
       falls \textbf{114 $\to$ 47}.
-    \item Fixing a parent rarely saves a row whose children stay wrong;
+    \item Only 47 of the 225 PS corrections yielded a fully correct row;
       breaking a correct parent always loses it.
   \end{itemize}
 \end{block}
@@ -228,7 +229,8 @@
         \item records: tuple accuracy among valid outputs
         \item single-field actions: that field's F1, or rare-class recall
         \item portfolio statistics: class-level scores, keeping validity
-        \item leaderboards: official wF1, but not for gaps under 0.008
+        \item leaderboards: official wF1, with uncertainty reported for score
+          differences
       \end{itemize}
   \end{itemize}
 \end{block}
