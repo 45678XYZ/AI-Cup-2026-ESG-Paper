@@ -14,8 +14,8 @@
 | Header band (full width) | NCU logo · title, authors, affiliation, team, venue · NTCIR logo | — |
 | A | **1 · Introduction**, ending in the research question below a thin rule | **2 · Task & Data**: two lists, labels and datasets |
 | B (full width) | **3 · Methodology**: Figure 1 (50%) and two lists, output rules and evaluation (46%) | — |
-| C (full width) | **4 · Results: Chinese Anchor**: Table 2 (57.5%) and Table 4 (39.5%), then two bullets | — |
-| D | **5 · Multilingual Replication**: Table 7 and two bullets | **6 · Why the Metrics Disagree** |
+| C (full width) | **4 · Results: Chinese Anchor**: Table 2 (57.5%) and Table 3 (39.5%), then two bullets | — |
+| D | **5 · Multilingual Replication**: Table 4 and two bullets | **6 · Why the Metrics Disagree** |
 | E | **7 · Implications for Audit Use** | **8 · Conclusion**, ending in the takeaway below a thin rule |
 | Footer band (full width, navy) | References [1]–[4], one per line · "Code & reproduction" with the repo URL · clickable QR code on a white square | — |
 
@@ -45,7 +45,7 @@ Green text is always bold and large: #00A040 on white is about 3.4:1, enough for
 
 ## Figures, tables, and logos
 
-- Figure 1 and Tables 2, 4, and 7 come straight from `figures/` and `tables/`. They keep the paper's numbering, so the poster cannot drift from the paper.
+- Figure 1 and Tables 2, 3, and 4 come straight from `figures/` and `tables/`, so the poster cannot drift from the paper. The table files keep the analysis pipeline's names, not the paper's numbers: `table4_contrasts.tex` is the paper's Table 3 and `table7_multilingual_mechanism.tex` its Table 4, so each caption states the paper's number.
 - `assets/ncu-logo.png` comes from Wikimedia Commons (`NCULogo.svg`) and is placed without a background.
 - `assets/ntcir-logo.tex` holds the NTCIR logo as TikZ `svg.path` data copied from the header of the NTCIR-19 site. Its colors are `ntcirletter` and `ntcirleaf`, which default to the official values. The poster sets the letters to white so they read on the navy band.
 

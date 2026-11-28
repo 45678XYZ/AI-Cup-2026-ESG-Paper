@@ -36,4 +36,4 @@ Hierarchical projection is a retraining-free validity layer. It removes every in
 ## Required visuals
 
 - Figure 1 (hierarchy and the seven decision rules) as the hero figure.
-- Table 2 (main results), Table 4 (contrasts), and Table 7 (five-corpus replication), all reused unchanged from `tables/`.
+- Table 2 (main results), Table 3 (contrasts), and Table 4 (five-corpus replication), all reused unchanged from `tables/` (`table2_main.tex`, `table4_contrasts.tex`, `table7_multilingual_mechanism.tex`).

@@ -16,7 +16,7 @@ Logos: NCU (left) and NTCIR (right, white letters with the green leaf).
 
 - ESG promise verification labels each paragraph with **four linked fields**, and the output is meant for audit-oriented use. (Section 1)
 - A record is only usable if its fields agree, yet independent per-field argmax combines plausible labels into an invalid tuple on **12.55%** of rows. (Section 1, Table 2)
-- The official metric scores each field on its own, so an invalid tuple still earns **44.3%** of the weighted field credit on average. (Section 1, Table 8)
+- The official metric scores each field on its own, so an invalid tuple still earns **44.3%** of the weighted field credit on average. (Section 1, Table 5)
 - **Question.** When a retraining-free decision rule makes every output legal, how do field-wise and whole-tuple scores change? (Section 1)
 
 ## 2 · Task & Data
@@ -51,14 +51,14 @@ Figure 1 of the paper, with the right-hand column below.
 
 ## 4 · Results: Chinese Anchor
 
-Tables 2 and 4 of the paper, side by side.
+Tables 2 and 3 of the paper, side by side.
 
-- Projection removes every invalid tuple (**12.55% → 0**) and raises tuple accuracy by **+0.035** (p_Holm = .001), while official wF1 does not move (Δ = −0.001, p_Holm = 1.000). (Tables 2, 4)
-- Searching all 17 states does not help: joint decoding loses **−0.006** tuple accuracy to projection (p_Holm = .028). (Table 4)
+- Projection removes every invalid tuple (**12.55% → 0**) and raises tuple accuracy by **+0.035** (p_Holm = .001), while official wF1 does not move (Δ = −0.001, p_Holm = 1.000). (Tables 2, 3)
+- Searching all 17 states does not help: joint decoding loses **−0.006** tuple accuracy to projection (p_Holm = .028). (Table 3)
 
 ## 5 · Multilingual Replication
 
-Table 7 of the paper.
+Table 4 of the paper.
 
 - Tuple accuracy rises in **32/32** external arms; wF1 rises in only **14/32** (EN 7/8, FR 5/8, JA 0/8, KO 2/8). (Section 6)
 - These are within-arm directions, not a ranking of languages. (Section 6)
@@ -66,7 +66,7 @@ Table 7 of the paper.
 ## 6 · Why the Metrics Disagree
 
 - A wrong parent can make projection overwrite a correct substantive child with N/A; a right parent lets it repair an unsupported child. (Section 7.1)
-- In each of the five preselected arms, correct N/A predictions increase, correct substantive predictions decrease, and tuple accuracy rises. (Table 7)
+- In each of the five preselected arms, correct N/A predictions increase, correct substantive predictions decrease, and tuple accuracy rises. (Table 4)
 - Pooled over both protocols (document-disjoint, same-document) and three seeds, joint decoding revises PS on **339 of 12,000** rows: 225 become correct and 114 wrong, but whole-row correctness on them falls **114 → 47**. (Section 7.1)
 - Only 47 of the 225 PS corrections yielded a fully correct row; breaking a correct parent always loses it. (Section 7.1)
 
